@@ -1,0 +1,110 @@
+[
+  {
+    "id":1,
+    "name":"大圣",
+    "roleId": 1,
+    "deptId": 5
+  },
+  {
+    "id":2,
+    "name":"八戒",
+    "roleId": 1,
+    "deptId": 5
+  },
+  {
+    "id":3,
+    "name":"沙僧",
+    "roleId": 1,
+    "deptId": 5
+  },
+  {
+    "id":4,
+    "name":"哪吒",
+    "roleId": 1,
+    "deptId": 6
+  },
+  {
+    "id":5,
+    "name":"金吒",
+    "roleId": 1,
+    "deptId": 6
+  },
+  {
+    "id":6,
+    "name":"木吒",
+    "roleId": 1,
+    "deptId": 6
+  },
+  {
+    "id":7,
+    "name":"张三丰",
+    "roleId": 2,
+    "deptId": 7
+  },
+  {
+    "id":8,
+    "name":"东方不败",
+    "roleId": 2,
+    "deptId": 7
+  },
+  {
+    "id":9,
+    "name":"独孤求败",
+    "roleId": 2,
+    "deptId": 7
+  },
+  {
+    "id":10,
+    "name":"刘备",
+    "roleId": 2,
+    "deptId": 8
+  },
+  {
+    "id":11,
+    "name":"曹操",
+    "roleId": 2,
+    "deptId": 8
+  },
+  {
+    "id":12,
+    "name":"孙权",
+    "roleId": 2,
+    "deptId": 8
+  },
+  {
+    "id":13,
+    "name":"西施",
+    "roleId": 3,
+    "deptId": 9
+  },
+  {
+    "id":14,
+    "name":"杨玉环",
+    "roleId": 3,
+    "deptId": 9
+  },
+  {
+    "id":15,
+    "name":"妲己",
+    "roleId": 3,
+    "deptId": 9
+  },
+  {
+    "id":16,
+    "name":"张三娘",
+    "roleId": 4,
+    "deptId": 10
+  },
+  {
+    "id":17,
+    "name":"虞美人",
+    "roleId": 4,
+    "deptId": 10
+  },
+  {
+    "id":18,
+    "name":"貂蝉",
+    "roleId": 4,
+    "deptId": 10
+  }
+]

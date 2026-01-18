@@ -1,0 +1,5 @@
+{
+  "alarmTimeout": 800,
+  "alarmSuccessRate" : 0.9,
+  "alarmTemplate": "北京时间：{},{}内,有{}条超时请求，高于告警阈值：{},成功率跌至：{}，低于告警阈值：{}"
+}

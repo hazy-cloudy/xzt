@@ -1,0 +1,62 @@
+[
+  {
+    "ruleId": 1,
+    "condition" : "cnty=US&amount<100",
+    "categoryId": "1",
+    "rate": 0
+  },
+  {
+    "ruleId": 2,
+    "condition" : "cnty=US&amount>=100&amount<500000",
+    "categoryId": "1",
+    "rate": 0.08
+  },
+  {
+    "ruleId": 3,
+    "condition" : "cnty=US&amount>=500000",
+    "categoryId": "1",
+    "rate": 0.05
+  },
+  {
+    "ruleId": 4,
+    "condition" : "cnty=KR&amount<50",
+    "categoryId": "1",
+    "rate": 0
+  },
+  {
+    "ruleId": 5,
+    "condition" : "cnty=KR&amount>=50",
+    "categoryId": "1",
+    "rate": 0.06
+  },
+  {
+    "ruleId": 6,
+    "condition" : "cnty=US&amount<100",
+    "categoryId": "2",
+    "rate": 0
+  },
+  {
+    "ruleId": 7,
+    "condition" : "cnty=US&amount>=100",
+    "categoryId": "2",
+    "rate": 0.08
+  },
+  {
+    "ruleId": 8,
+    "condition" : "cnty=KR&amount<50",
+    "categoryId": "2",
+    "rate": 0
+  },
+  {
+    "ruleId": 9,
+    "condition" : "cnty=KR&amount>=50",
+    "categoryId": "2",
+    "rate": 0.08
+  },
+  {
+    "ruleId": 10,
+    "condition" : "default",
+    "categoryId": "-",
+    "rate": 0.05
+  }
+]

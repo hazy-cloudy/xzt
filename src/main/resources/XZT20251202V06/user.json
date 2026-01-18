@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "吴生",
+    "nickName": "百十里",
+    "sex": 0,
+    "age": 17,
+    "phone": 13709907680,
+    "password": "$2a$10$YNGkVvC.nlw8nD8UsfpH5.jMxw1XsfglplBYLrE81EzvmRa5JiSv6"
+  },
+  {
+    "id": 2,
+    "name": "谢广",
+    "nickName": "笑月",
+    "sex": 0,
+    "age": 19,
+    "phone": 15226280811,
+    "password": "$2a$10$Y5yBnqq2Y8ONXcRP4z1wse..kKa1sx.AUEy3NqZ2a0N9OeWeVuTRy"
+  },
+  {
+    "id": 3,
+    "name": "陈莉",
+    "nickName": "白茉莉",
+    "sex": 0,
+    "age": 18,
+    "phone": 19577216433,
+    "password": "$2a$10$kNq/RkXEcheJ9Rh206H8Pe3olTc72fOjTiBASoQOOl7Fq/I6r7sei"
+  }
+]

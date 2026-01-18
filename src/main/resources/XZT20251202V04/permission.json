@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "permission": "code_pull",
+    "target": "gitlab"
+  },
+  {
+    "id": 2,
+    "permission": "code_push",
+    "target": "gitlab"
+  },
+  {
+    "id": 3,
+    "permission": "code_merge",
+    "target": "gitlab"
+  },
+  {
+    "id": 4,
+    "permission": "code_checkout",
+    "target": "gitlab"
+  },
+  {
+    "id": 5,
+    "permission": "ci_deploy",
+    "target": "gitlab"
+  },
+  {
+    "id": 6,
+    "permission": "ci_run",
+    "target": "gitlab"
+  },
+  {
+    "id": 7,
+    "permission": "ci_stop",
+    "target": "gitlab"
+  },
+  {
+    "id": 8,
+    "permission": "ci_deploy",
+    "target": "gitlab"
+  },
+  {
+    "id": 9,
+    "permission": "field",
+    "target": "promotion"
+  },
+  {
+    "id": 10,
+    "permission": "submit",
+    "target": "promotion"
+  },
+  {
+    "id": 11,
+    "permission": "submit",
+    "target": "promotion"
+  },
+  {
+    "id": 12,
+    "permission": "submit",
+    "target": "business"
+  }
+]
