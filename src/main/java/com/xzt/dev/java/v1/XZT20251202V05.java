@@ -45,7 +45,7 @@ public class XZT20251202V05 {
                 .sorted(Comparator.comparing(ConditionDTO::getConditionSort))
                 .collect(Collectors.toList());
 
-
+        System.out.println();
     }
 
     //TODO 2. 实现一个条件计算器，适用于 condition.json 的多种计算规则
